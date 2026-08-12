@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PALANI BARBER CLUB — La Perla, Callao</title>
+<meta name="description" content="PALANI BARBER CLUB. Barbería premium en La Perla, Callao. Estilo, precisión y actitud.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain-overlay"></div>
+
+<!-- NAVBAR -->
+<header class="navbar" id="navbar">
+  <div class="navbar__inner">
+    <a href="#inicio" class="navbar__logo">
+      <span class="navbar__logo-mark">P</span>
+      <span class="navbar__logo-text">PALANI <em>Barber Club</em></span>
+    </a>
+
+    <nav class="navbar__links" id="navLinks">
+      <a href="#inicio" class="nav-link">Inicio</a>
+      <a href="#nosotros" class="nav-link">Nosotros</a>
+      <a href="#servicios" class="nav-link">Servicios</a>
+      <a href="#galeria" class="nav-link">Galería</a>
+      <a href="#contacto" class="nav-link">Contacto</a>
+      <a href="#contacto" class="btn btn--outline navbar__cta">Reservar</a>
+    </nav>
+
+    <button class="navbar__burger" id="burgerBtn" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero__media">
+    <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=1920&auto=format&fit=crop" alt="Interior de barbería moderna" class="hero__img">
+    <div class="hero__overlay"></div>
+  </div>
+
+  <div class="hero__content">
+    <p class="hero__brand reveal-load" data-delay="1">PALANI BARBER CLUB</p>
+    <p class="hero__tagline reveal-load" data-delay="2">ESTILO <span>•</span> PRECISIÓN <span>•</span> ACTITUD</p>
+    <h1 class="hero__title reveal-load" data-delay="3">Tu estilo<br>comienza <span class="text-accent">aquí.</span></h1>
+    <p class="hero__desc reveal-load" data-delay="4">Un espacio pensado para el hombre que cuida cada detalle. Cortes precisos, actitud auténtica, ambiente de club.</p>
+
+    <div class="hero__actions reveal-load" data-delay="5">
+      <a href="#contacto" class="btn btn--primary">Reservar cita</a>
+      <a href="#servicios" class="btn btn--ghost">Ver servicios</a>
+    </div>
+  </div>
+
+  <div class="hero__seal reveal-load" data-delay="5" aria-hidden="true">
+    <svg viewBox="0 0 160 160" class="seal-svg">
+      <circle cx="80" cy="80" r="72" class="seal-ring"/>
+      <circle cx="80" cy="80" r="60" class="seal-ring seal-ring--inner"/>
+      <path id="sealCirclePath" d="M 80,80 m -68,0 a 68,68 0 1,1 136,0 a 68,68 0 1,1 -136,0" fill="none"/>
+      <text class="seal-text">
+        <textPath href="#sealCirclePath" startOffset="0%">PALANI BARBER CLUB • LA PERLA, CALLAO •</textPath>
+      </text>
+      <path d="M80 55 L80 105 M62 68 Q80 78 98 68" class="seal-icon"/>
+    </svg>
+  </div>
+
+  <a href="#nosotros" class="scroll-indicator" aria-label="Desplázate hacia abajo">
+    <span class="scroll-indicator__line"></span>
+    <span class="scroll-indicator__label">Scroll</span>
+  </a>
+</section>
+
+<!-- SOBRE PALANI -->
+<section class="about" id="nosotros">
+  <div class="about__grid">
+    <div class="about__media reveal" data-reveal="left">
+      <img src="https://images.unsplash.com/photo-1521490878406-c1f0da2c9f60?q=80&w=1200&auto=format&fit=crop" alt="Barbero trabajando con precisión">
+      <div class="about__media-frame"></div>
+    </div>
+
+    <div class="about__content reveal" data-reveal="right">
+      <p class="eyebrow">Sobre Palani</p>
+      <h2 class="section-title">Más que <span class="text-accent">un corte.</span></h2>
+      <p class="about__text">Un espacio creado para quienes buscan cuidar su imagen, encontrar su estilo y disfrutar una experiencia diferente.</p>
+
+      <div class="about__pillars">
+        <div class="pillar">
+          <span class="pillar__num">01</span>
+          <span class="pillar__label">Estilo</span>
+        </div>
+        <div class="pillar">
+          <span class="pillar__num">02</span>
+          <span class="pillar__label">Precisión</span>
+        </div>
+        <div class="pillar">
+          <span class="pillar__num">03</span>
+          <span class="pillar__label">Experiencia</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section class="services" id="servicios">
+  <div class="section-head reveal">
+    <p class="eyebrow">Servicios</p>
+    <h2 class="section-title">Cuidado con <span class="text-accent">actitud.</span></h2>
+  </div>
+
+  <div class="services__grid">
+
+    <article class="service-card reveal" style="--i:0">
+      <div class="service-card__icon">
+        <svg viewBox="0 0 48 48"><path d="M8 14 L40 14 M8 24 L40 24 M8 34 L28 34" /></svg>
+      </div>
+      <h3>Corte de cabello</h3>
+      <p>Corte a medida según forma de rostro y estilo personal.</p>
+      <div class="service-card__footer">
+        <span class="service-card__price">S/ --</span>
+        <a href="#contacto" class="service-card__cta">Reservar →</a>
+      </div>
+    </article>
+
+    <article class="service-card reveal" style="--i:1">
+      <div class="service-card__icon">
+        <svg viewBox="0 0 48 48"><path d="M24 6 C14 6 8 16 10 26 C11 32 16 40 24 42 C32 40 37 32 38 26 C40 16 34 6 24 6 Z" /></svg>
+      </div>
+      <h3>Corte + Barba</h3>
+      <p>El combo completo: cabello y barba en total armonía.</p>
+      <div class="service-card__footer">
+        <span class="service-card__price">S/ --</span>
+        <a href="#contacto" class="service-card__cta">Reservar →</a>
+      </div>
+    </article>
+
+    <article class="service-card reveal" style="--i:2">
+      <div class="service-card__icon">
+        <svg viewBox="0 0 48 48"><path d="M10 30 Q24 40 38 30 Q30 20 24 10 Q18 20 10 30 Z" /></svg>
+      </div>
+      <h3>Perfilado de barba</h3>
+      <p>Definición y contorno preciso para una barba impecable.</p>
+      <div class="service-card__footer">
+        <span class="service-card__price">Consultar</span>
+        <a href="#contacto" class="service-card__cta">Reservar →</a>
+      </div>
+    </article>
+
+    <article class="service-card reveal" style="--i:3">
+      <div class="service-card__icon">
+        <svg viewBox="0 0 48 48"><path d="M12 12 L36 36 M14 34 L34 14" /><circle cx="24" cy="24" r="20" /></svg>
+      </div>
+      <h3>Afeitado</h3>
+      <p>Afeitado clásico a navaja, ritual de toalla caliente.</p>
+      <div class="service-card__footer">
+        <span class="service-card__price">S/ --</span>
+        <a href="#contacto" class="service-card__cta">Reservar →</a>
+      </div>
+    </article>
+
+    <article class="service-card service-card--premium reveal" style="--i:4">
+      <div class="service-card__icon">
+        <svg viewBox="0 0 48 48"><path d="M24 6 L28 18 L40 18 L30 26 L34 38 L24 30 L14 38 L18 26 L8 18 L20 18 Z" /></svg>
+      </div>
+      <h3>Servicio Premium</h3>
+      <p>Experiencia completa: corte, barba, afeitado y cuidado facial.</p>
+      <div class="service-card__footer">
+        <span class="service-card__price">Consultar</span>
+        <a href="#contacto" class="service-card__cta">Reservar →</a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- EXPERIENCIA -->
+<section class="experience">
+  <div class="experience__media">
+    <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?q=80&w=1920&auto=format&fit=crop" alt="Detalle de barbería en tonos oscuros">
+    <div class="experience__overlay"></div>
+  </div>
+  <div class="experience__content reveal">
+    <h2 class="experience__title">
+      <span>TU IMAGEN.</span>
+      <span>TU ESTILO.</span>
+      <span class="text-accent">TU MOMENTO.</span>
+    </h2>
+    <p class="experience__sub">Déjanos llevar tu look al siguiente nivel.</p>
+  </div>
+</section>
+
+<!-- GALERÍA -->
+<section class="gallery" id="galeria">
+  <div class="section-head reveal">
+    <p class="eyebrow">Galería</p>
+    <h2 class="section-title">El <span class="text-accent">detalle</span> lo es todo.</h2>
+  </div>
+
+  <div class="gallery__grid">
+    <div class="gallery__item reveal" style="--i:0">
+      <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?q=80&w=900&auto=format&fit=crop" alt="Corte masculino moderno">
+      <span class="gallery__tag">PALANI</span>
+    </div>
+    <div class="gallery__item gallery__item--tall reveal" style="--i:1">
+      <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?q=80&w=900&auto=format&fit=crop" alt="Barbero perfilando barba">
+      <span class="gallery__tag">PALANI</span>
+    </div>
+    <div class="gallery__item reveal" style="--i:2">
+      <img src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?q=80&w=900&auto=format&fit=crop" alt="Herramientas de barbería">
+      <span class="gallery__tag">PALANI</span>
+    </div>
+    <div class="gallery__item reveal" style="--i:3">
+      <img src="https://images.unsplash.com/photo-1519345182560-3f2917c472ef?q=80&w=900&auto=format&fit=crop" alt="Detalle del local de barbería">
+      <span class="gallery__tag">PALANI</span>
+    </div>
+    <div class="gallery__item gallery__item--tall reveal" style="--i:4">
+      <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?q=80&w=900&auto=format&fit=crop" alt="Barbero trabajando en cliente">
+      <span class="gallery__tag">PALANI</span>
+    </div>
+    <div class="gallery__item reveal" style="--i:5">
+      <img src="https://images.unsplash.com/photo-1493256338651-d82f7acb2b38?q=80&w=900&auto=format&fit=crop" alt="Silla de barbería vintage">
+      <span class="gallery__tag">PALANI</span>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section class="testimonials">
+  <div class="section-head reveal">
+    <p class="eyebrow">Testimonios</p>
+    <h2 class="section-title">Boceto de <span class="text-accent">opiniones.</span></h2>
+    <p class="testimonials__disclaimer">* Testimonios de ejemplo para este boceto. No representan reseñas reales.</p>
+  </div>
+
+  <div class="testimonials__grid">
+    <article class="testimonial-card reveal" style="--i:0">
+      <div class="testimonial-card__stars">★★★★★</div>
+      <p>"Excelente atención y muy buen resultado."</p>
+      <span class="testimonial-card__author">— Cliente</span>
+    </article>
+    <article class="testimonial-card reveal" style="--i:1">
+      <div class="testimonial-card__stars">★★★★★</div>
+      <p>"Ambiente cómodo y trabajo muy prolijo."</p>
+      <span class="testimonial-card__author">— Cliente</span>
+    </article>
+    <article class="testimonial-card reveal" style="--i:2">
+      <div class="testimonial-card__stars">★★★★★</div>
+      <p>"Se nota el cuidado en cada detalle del corte."</p>
+      <span class="testimonial-card__author">— Cliente</span>
+    </article>
+  </div>
+</section>
+
+<!-- UBICACIÓN / CONTACTO -->
+<section class="location" id="contacto">
+  <div class="location__grid">
+    <div class="location__info reveal" data-reveal="left">
+      <p class="eyebrow">Visítanos</p>
+      <h2 class="section-title">PALANI <span class="text-accent">Barber Club</span></h2>
+
+      <ul class="location__list">
+        <li>
+          <span class="location__icon">📍</span>
+          <span>Jr. Grito de Huaura 220, La Perla, Callao, Perú</span>
+        </li>
+        <li>
+          <span class="location__icon">☎</span>
+          <span>+51 945 581 636</span>
+        </li>
+        <li>
+          <span class="location__icon">🕒</span>
+          <span>11:00 AM — 10:00 PM</span>
+        </li>
+      </ul>
+
+      <div class="location__actions">
+        <a href="https://www.google.com/maps/search/?api=1&query=Jr.+Grito+de+Huaura+220,+La+Perla,+Callao" target="_blank" rel="noopener" class="btn btn--outline">Cómo llegar</a>
+        <a href="tel:+51945581636" class="btn btn--ghost">Contactar</a>
+        <a href="#contacto" class="btn btn--primary">Reservar cita</a>
+      </div>
+    </div>
+
+    <div class="location__map reveal" data-reveal="right">
+      <div class="map-placeholder">
+        <span class="map-placeholder__pin">📍</span>
+        <p>Mapa de Google Maps</p>
+        <span class="map-placeholder__note">Se insertará el mapa real en la siguiente versión</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <span class="footer__logo">PALANI <em>Barber Club</em></span>
+      <p class="footer__tagline">ESTILO • PRECISIÓN • ACTITUD</p>
+    </div>
+
+    <nav class="footer__links">
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#galeria">Galería</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <div class="footer__social">
+      <a href="#" aria-label="Instagram">IG</a>
+      <a href="#" aria-label="Facebook">FB</a>
+      <a href="#" aria-label="TikTok">TT</a>
+      <a href="#" aria-label="WhatsApp">WA</a>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <p>© 2026 Palani Barber Club — Boceto de portafolio. Todos los datos de contacto son reales; el contenido de precios y textos aún está en desarrollo.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
